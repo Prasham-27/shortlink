@@ -6,7 +6,7 @@ A production-style URL shortener with a polished dashboard and a from-scratch Re
 
 ## Live Demo
 
-Screenshot placeholder: run the app locally and capture the dashboard at `http://localhost:8000`.
+placeholder: run the app locally and capture the dashboard at `http://localhost:8000`.
 
 Run locally with:
 
