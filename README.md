@@ -134,5 +134,3 @@ if not result.allowed:
 - Add automated tests for API behavior, aggregation, and rate limiting.
 
 ---
-
-Built by [Your Name] · Part of an AI engineering portfolio
