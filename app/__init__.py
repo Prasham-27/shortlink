@@ -1,0 +1,1 @@
+"""shortlink application package."""
